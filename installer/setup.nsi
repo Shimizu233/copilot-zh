@@ -20,8 +20,8 @@
 
 Name "${APPNAME}"
 OutFile "${OUTFILE}"
-InstallDir "$LOCALAPPDATA\CopilotZh"
-InstallDirRegKey HKCU "Software\CopilotZh" "InstallDir"
+InstallDir "$LOCALAPPDATA\Programs\CopilotZh"
+InstallDirRegKey HKCU "Software\CopilotZh" "InstallDirV2"
 RequestExecutionLevel user
 SetCompressor /SOLID lzma
 BrandingText "${APPNAME}"
@@ -134,7 +134,15 @@ Section "Install"
   Delete "$SMPROGRAMS\GitHub Copilot 中文版.lnk"
   CreateShortCut "$SMPROGRAMS\Copilot.lnk" "$WINDIR\System32\wscript.exe" '"$INSTDIR\launcher.vbs"' "${OFFICIAL_EXE}" 0
 
+  ; 0.3.1 起从 %LOCALAPPDATA%\CopilotZh 迁移到 Programs\CopilotZh；清理旧布局。
+  StrCmp "$INSTDIR" "$LOCALAPPDATA\CopilotZh" legacy_cleanup_done
+  IfFileExists "$LOCALAPPDATA\CopilotZh\*.*" 0 legacy_cleanup_done
+    DetailPrint "清理旧版运行时..."
+    RMDir /r "$LOCALAPPDATA\CopilotZh"
+  legacy_cleanup_done:
+
   WriteRegStr HKCU "Software\CopilotZh" "InstallDir" "$INSTDIR"
+  WriteRegStr HKCU "Software\CopilotZh" "InstallDirV2" "$INSTDIR"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\CopilotZh" "DisplayName" "${APPNAME}"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\CopilotZh" "DisplayVersion" "${VERSION}"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\CopilotZh" "Publisher" "${PUBLISHER}"

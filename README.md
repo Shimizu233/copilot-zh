@@ -25,9 +25,11 @@ GitHub Copilot 桌面版（Windows）的非官方简体中文运行时汉化。
 
 1. 下载官方 GitHub Copilot 最新版（官方源 → `gh-proxy.org` → `ghproxy.xyz`，带 3 MB/s 速度阈值和签名校验）；
 2. 静默安装官方程序；
-3. 部署汉化运行时和内置 Node；
+3. 部署汉化运行时和内置 Node 到 `%LOCALAPPDATA%\Programs\CopilotZh`；
 4. 创建开始菜单快捷方式 `Copilot`；
 5. 启动中文界面。
+
+从 0.3.1 起安装到 `%LOCALAPPDATA%\Programs\CopilotZh`；安装时会自动清理旧版的 `%LOCALAPPDATA%\CopilotZh` 运行时。
 
 安装前请先从系统托盘完全退出 Copilot。安装器检测到 `github.exe` 正在运行会中止，不会强制关闭你的进程。
 
