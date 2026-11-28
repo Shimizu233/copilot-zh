@@ -1,0 +1,17 @@
+{
+  "version": "0.3.0",
+  "official": {
+    "latest": "https://github.com/github/app/releases/latest",
+    "downloadUrl": "https://github.com/github/app/releases/latest/download/GitHub-Copilot-windows-x64-setup.exe"
+  },
+  "downloadUrls": [
+    "https://github.com/github/app/releases/latest/download/GitHub-Copilot-windows-x64-setup.exe",
+    "https://gh-proxy.org/https://github.com/github/app/releases/latest/download/GitHub-Copilot-windows-x64-setup.exe",
+    "https://ghproxy.xyz/https://github.com/github/app/releases/latest/download/GitHub-Copilot-windows-x64-setup.exe"
+  ],
+  "install": {
+    "installDir": "%LOCALAPPDATA%\\CopilotZh",
+    "appExe": "%LOCALAPPDATA%\\Programs\\GitHub Copilot\\github.exe",
+    "shortcutName": "Copilot"
+  }
+}

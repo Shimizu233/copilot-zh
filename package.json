@@ -1,0 +1,19 @@
+{
+  "name": "copilot-zh",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Unofficial runtime Chinese localization for the GitHub Copilot desktop app",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/launcher.ts",
+    "inject": "node src/injector.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.0"
+  }
+}
