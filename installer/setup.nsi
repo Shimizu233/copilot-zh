@@ -4,7 +4,7 @@
 
 ; 构建脚本会通过 /DVERSION=... 传入实际版本；这里只是直接运行 makensis 时的兜底值。
 !ifndef VERSION
-  !define VERSION "0.4.0"
+  !define VERSION "0.4.1"
 !endif
 !ifndef PAYLOAD
   !define PAYLOAD "..\dist\build\payload"
