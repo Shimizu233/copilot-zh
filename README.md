@@ -37,7 +37,7 @@ GitHub Copilot 桌面版（Windows）的非官方简体中文运行时汉化。
 
 ## 本地开发
 
-要求：Windows + Node.js 24（直接运行 TypeScript，无需构建）。
+要求：Windows + Node.js 24（直接运行 TypeScript，无需构建）。发布安装包里的启动器使用 Rust GNU 工具链（`stable-x86_64-pc-windows-gnu`）编译。
 
 ```powershell
 node src/launcher.ts
@@ -51,7 +51,7 @@ npm start
 
 ## 构建安装包
 
-要求：Node.js 24、NSIS 3.13（`makensis.exe`）。
+要求：Node.js 24、NSIS 3.13（`makensis.exe`）、Rust GNU 工具链（`stable-x86_64-pc-windows-gnu`）。
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/build-release.ps1
@@ -78,9 +78,10 @@ installer/
   setup.nsi            NSIS 安装器
   download-official.ps1 多源下载与签名校验
   config.json          官方源和镜像列表
-launcher.vbs           隐藏控制台启动器
+launcher/
+  src/main.rs          Rust 隐藏启动器（无控制台，启动内置 Node）
 scripts/
-  build-release.ps1    构建 NSIS 安装包
+  build-release.ps1    构建 Rust 启动器与 NSIS 安装包
 ```
 
 ## 词典

@@ -47,7 +47,7 @@ VIAddVersionKey "LegalCopyright" "Unofficial localization"
 !insertmacro MUI_PAGE_WELCOME
 !insertmacro MUI_PAGE_DIRECTORY
 !insertmacro MUI_PAGE_INSTFILES
-!define MUI_FINISHPAGE_RUN "$INSTDIR\launcher.vbs"
+!define MUI_FINISHPAGE_RUN "$INSTDIR\launcher.exe"
 !define MUI_FINISHPAGE_RUN_TEXT "启动 GitHub Copilot 中文版"
 !insertmacro MUI_PAGE_FINISH
 
@@ -125,14 +125,15 @@ Section "Install"
   SetOutPath "$INSTDIR\runtime"
   File /r "${PAYLOAD}\runtime\*.*"
   SetOutPath "$INSTDIR"
-  File "${PAYLOAD}\launcher.vbs"
+  File "${PAYLOAD}\launcher.exe"
   File "${PAYLOAD}\config.json"
+  Delete "$INSTDIR\launcher.vbs"
 
   WriteUninstaller "$INSTDIR\uninstall.exe"
   CreateDirectory "$SMPROGRAMS"
   Delete "$SMPROGRAMS\GitHub Copilot.lnk"
   Delete "$SMPROGRAMS\GitHub Copilot 中文版.lnk"
-  CreateShortCut "$SMPROGRAMS\Copilot.lnk" "$WINDIR\System32\wscript.exe" '"$INSTDIR\launcher.vbs"' "${OFFICIAL_EXE}" 0
+  CreateShortCut "$SMPROGRAMS\Copilot.lnk" "$INSTDIR\launcher.exe" "" "${OFFICIAL_EXE}" 0
 
   ; 0.3.1 起从 %LOCALAPPDATA%\CopilotZh 迁移到 Programs\CopilotZh；清理旧布局。
   StrCmp "$INSTDIR" "$LOCALAPPDATA\CopilotZh" legacy_cleanup_done

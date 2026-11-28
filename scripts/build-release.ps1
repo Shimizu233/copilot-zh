@@ -1,5 +1,5 @@
 ﻿param(
-  [string]$Version = '0.3.1'
+  [string]$Version = '0.4.0'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -26,8 +26,21 @@ Copy-Item -LiteralPath (Join-Path $root 'src') -Destination (Join-Path $payloadA
 Copy-Item -LiteralPath (Join-Path $root 'dict') -Destination (Join-Path $payloadApp 'dict') -Recurse -Force
 Copy-Item -LiteralPath (Join-Path $root 'package.json') -Destination (Join-Path $payloadApp 'package.json') -Force
 Copy-Item -LiteralPath (Join-Path $root 'README.md') -Destination (Join-Path $payloadApp 'README.md') -Force
-Copy-Item -LiteralPath (Join-Path $root 'launcher.vbs') -Destination (Join-Path $payloadDir 'launcher.vbs') -Force
 Copy-Item -LiteralPath (Join-Path $root 'installer\config.json') -Destination (Join-Path $payloadDir 'config.json') -Force
+
+Write-Host "编译 Rust 启动器..."
+$cargo = Join-Path $env:USERPROFILE '.cargo\bin\cargo.exe'
+if (-not (Test-Path -LiteralPath $cargo)) {
+  $cargoCommand = Get-Command cargo -ErrorAction SilentlyContinue
+  if ($cargoCommand) { $cargo = $cargoCommand.Source }
+}
+if (-not (Test-Path -LiteralPath $cargo)) { throw "找不到 cargo；请先安装 Rust GNU 工具链" }
+$launcherManifest = Join-Path $root 'launcher\Cargo.toml'
+& $cargo build --release --target x86_64-pc-windows-gnu --manifest-path $launcherManifest
+if ($LASTEXITCODE -ne 0) { throw "Rust 启动器编译失败：$LASTEXITCODE" }
+$launcherExe = Join-Path $root 'launcher\target\x86_64-pc-windows-gnu\release\launcher.exe'
+if (-not (Test-Path -LiteralPath $launcherExe)) { throw "Rust 启动器未生成：$launcherExe" }
+Copy-Item -LiteralPath $launcherExe -Destination (Join-Path $payloadDir 'launcher.exe') -Force
 
 Write-Host "收集 Node 运行时..."
 $nodeExe = (Get-Command node).Source

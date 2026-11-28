@@ -3,6 +3,7 @@ dist/
 out/
 work/
 extracted/
+launcher/target/
 *.exe
 *.dll
 *.log
