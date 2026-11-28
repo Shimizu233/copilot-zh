@@ -4,7 +4,7 @@
 
 ; 构建脚本会通过 /DVERSION=... 传入实际版本；这里只是直接运行 makensis 时的兜底值。
 !ifndef VERSION
-  !define VERSION "0.4.1"
+  !define VERSION "0.4.2"
 !endif
 !ifndef PAYLOAD
   !define PAYLOAD "..\dist\build\payload"
@@ -84,9 +84,9 @@ Section "Install"
     Abort
   copilot_not_running:
 
-  DetailPrint "下载官方 GitHub Copilot 最新版（约 500 MB）..."
   SetOutPath "$TEMP"
   File "download-official.ps1"
+  DetailPrint "下载官方 GitHub Copilot 最新版（约 500 MB）..."
   nsExec::ExecToStack "powershell.exe -NoProfile -ExecutionPolicy Bypass -File $\"$TEMP\download-official.ps1$\" $\"${OFFICIAL_URL}$\" $\"$TEMP\copilot-zh-official-setup.exe$\""
   Pop $0
   Pop $1

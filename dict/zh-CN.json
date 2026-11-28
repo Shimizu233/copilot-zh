@@ -3,7 +3,7 @@
     "locale": "zh-CN",
     "appVersion": "1.5.0",
     "bundleHash": "TBD",
-    "updatedAt": "2026-11-27T10:10:17.360Z",
+    "updatedAt": "2026-11-28T11:21:47.543Z",
     "source": "bootstrap"
   },
   "texts": {
@@ -1045,7 +1045,22 @@
     "Review these PRs": "审查这些 PR",
     "Needs review": "需要审查",
     "Assignee": "负责人",
-    "Search settings": "搜索设置"
+    "Search settings": "搜索设置",
+    "GitHub, the fastest way from idea to done.": "GitHub，从想法到完成的最快方式。",
+    "Run sessions in parallel, track your progress, and keep your work moving.": "并行运行会话，跟踪进度，让工作持续推进。",
+    "Sign in to GitHub": "登录 GitHub",
+    "Sign in to GitHub Enterprise Cloud (*.ghe.com)": "登录 GitHub Enterprise Cloud（*.ghe.com）",
+    "Sign-in opens your default browser. Authorize the app there, then return here to continue.": "登录会在默认浏览器中打开。在浏览器中授权后，回到这里继续。",
+    "Accessibility settings": "辅助功能设置",
+    "Connect your work. Start with a local folder or a repository.": "连接你的工作。从本地文件夹或仓库开始。",
+    "Clone location": "克隆位置",
+    "Local folders and repositories": "本地文件夹和仓库",
+    "Work with your documents, research, or code. Any folder works.": "使用你的文档、研究或代码。任何文件夹都可以。",
+    "From GitHub": "来自 GitHub",
+    "Build on your code, documentation, and shared repositories.": "基于你的代码、文档和共享仓库继续构建。",
+    "Nothing selected yet.": "还没有选择任何内容。",
+    "Skip": "跳过",
+    "Scaffold a project structure with best practices.": "用最佳实践搭建项目结构。"
   },
   "patterns": [
     {
@@ -1492,6 +1507,10 @@
     "Regex used to detect a dev server URL in Run output. Matches VS Code's serverReadyAction.pattern. Clear the field and save to go back to the default detector.": "用于在运行输出中检测开发服务器 URL 的正则表达式。与 VS Code 的 serverReadyAction.pattern 一致。清空并保存可恢复默认检测器。",
     "I can tackle independent tasks in parallel sessions. Follow their progress in Overview↗. Tell me how you like to work, and I'll remember.": "我可以在并行会话中处理独立任务。在“概览”中查看进度。告诉我你喜欢怎样工作，我会记住。",
     "Start with an idea below, or tell me what you'd like to do and add any context that might help. You can follow the sessions and their progress in Overview↗.": "从下面的想法开始，或者告诉我你想做什么，并补充可能有帮助的上下文。你可以在“概览”中查看会话及其进度。",
-    "Start with an idea below, or tell me what you'd like to do and add any context that might help. You can follow the sessions and their progress in Overview (opens tab) .": "从下面的想法开始，或者告诉我你想做什么，并补充可能有帮助的上下文。你可以在“概览”中查看会话及其进度。"
+    "Start with an idea below, or tell me what you'd like to do and add any context that might help. You can follow the sessions and their progress in Overview (opens tab) .": "从下面的想法开始，或者告诉我你想做什么，并补充可能有帮助的上下文。你可以在“概览”中查看会话及其进度。",
+    "GitHub, the fastest way from idea to done.": "GitHub，从想法到完成的最快方式。",
+    "Run sessions in parallel, track your progress, and keep your work moving.": "并行运行会话，跟踪进度，让工作持续推进。",
+    "Connect your work. Start with a local folder or a repository.": "连接你的工作。从本地文件夹或仓库开始。",
+    "Build on your code, documentation, and shared repositories.": "基于你的代码、文档和共享仓库继续构建。"
   }
 }

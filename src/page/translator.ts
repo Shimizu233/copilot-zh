@@ -264,6 +264,9 @@
 
   const apply = (): void => {
     if (!enabled || !document.body) return;
+    // Run whole-sentence replacements first so mixed text (e.g. onboarding
+    // headlines with inline links) is translated as one unit.
+    applyWholeTexts();
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     let node: Node | null;
     while ((node = walker.nextNode())) applyTextNode(node as Text);
@@ -275,7 +278,6 @@
       applyAttrs(el);
     }
     applySelectorTexts();
-    applyWholeTexts();
     maybeReveal();
     if (!startup) prewarm();
   };

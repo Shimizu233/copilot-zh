@@ -1,5 +1,5 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "official": {
     "latest": "https://github.com/github/app/releases/latest",
     "downloadUrl": "https://github.com/github/app/releases/latest/download/GitHub-Copilot-windows-x64-setup.exe"
