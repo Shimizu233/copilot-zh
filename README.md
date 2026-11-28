@@ -6,6 +6,8 @@ GitHub Copilot 桌面版（Windows）的非官方简体中文运行时汉化。
 
 > 非官方项目，与 GitHub, Inc. 无关。官方桌面端是闭源软件；本仓库只包含汉化运行时，不包含、也不再分发官方程序本体。
 
+上游官方仓库（发布页、changelog 和文档，不含桌面端源码）：<https://github.com/github/app>
+
 ## 特性
 
 - 运行时 DOM 翻译：精确文本、正则、placeholder/aria/title 属性；
