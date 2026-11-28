@@ -1,4 +1,4 @@
-﻿param(
+param(
   [string]$Version = '0.3.0'
 )
 
@@ -72,12 +72,12 @@ $info = @(
 Set-Content -LiteralPath (Join-Path $releaseDir 'release-info.txt') -Value $info -Encoding UTF8
 
 $hashLines = Get-ChildItem -LiteralPath $releaseDir -File |
-  Where-Object { $_.Name -ne 'SHA256SUMS.txt' } |
+  Where-Object { $_.Name -ne 'SHA256SUMS.md' } |
   ForEach-Object {
     $hash = (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
     "$hash  $($_.Name)"
   }
-Set-Content -LiteralPath (Join-Path $releaseDir 'SHA256SUMS.txt') -Value $hashLines -Encoding ASCII
+Set-Content -LiteralPath (Join-Path $releaseDir 'SHA256SUMS.md') -Value $hashLines -Encoding ASCII
 
 Write-Host ""
 Write-Host "Release 产物：" -ForegroundColor Green
