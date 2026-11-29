@@ -1,4 +1,4 @@
-﻿param(
+param(
   [string]$Version = '0.4.2'
 )
 
@@ -109,13 +109,10 @@ $info = @(
 ) -join [Environment]::NewLine
 Set-Content -LiteralPath (Join-Path $releaseDir 'release-info.txt') -Value $info -Encoding UTF8
 
-$hashLines = Get-ChildItem -LiteralPath $releaseDir -File |
-  Where-Object { $_.Name -ne 'SHA256SUMS.md' } |
-  ForEach-Object {
-    $hash = (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
-    "$hash  $($_.Name)"
-  }
-Set-Content -LiteralPath (Join-Path $releaseDir 'SHA256SUMS.md') -Value $hashLines -Encoding ASCII
+$installerName = "copilot-zh-setup-$Version.exe"
+$checksumPath = Join-Path $releaseDir "$installerName.sha256"
+$installerHash = (Get-FileHash -LiteralPath $releaseExe -Algorithm SHA256).Hash.ToLowerInvariant()
+"$installerHash  $installerName" | Set-Content -LiteralPath $checksumPath -Encoding ASCII
 
 Write-Host ""
 Write-Host "Release 产物：" -ForegroundColor Green

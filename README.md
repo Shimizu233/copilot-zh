@@ -60,7 +60,7 @@ powershell -ExecutionPolicy Bypass -File scripts/build-release.ps1
 产物在 `dist/release/`：
 
 - `copilot-zh-setup-<version>.exe`：NSIS 安装包，上传到 GitHub Release；
-- `SHA256SUMS.md`：校验和。
+- `copilot-zh-setup-<version>.exe.sha256`：安装包 SHA-256 sidecar。
 
 源码压缩包不需要单独上传；GitHub Release 会自动附带当前 tag 的 source zip/tar.gz。
 
