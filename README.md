@@ -4,6 +4,8 @@ GitHub Copilot 桌面版（Windows）的非官方简体中文运行时汉化。
 
 不修改官方安装目录、不替换 `github.exe`、不破坏官方签名。通过 WebView2 DevTools Protocol 在运行时注入翻译脚本，并提供 NSIS 安装包把「官方最新版 + 汉化运行时 + 快捷方式」串起来。
 
+当前适配上游 **GitHub Copilot 1.6.2**（2026-12-05）。词典包含 1105 条精确文本、27 条整句正则、174 条 aria 与 24 条 placeholder 规则。
+
 > 非官方项目，与 GitHub, Inc. 无关。官方桌面端是闭源软件；本仓库只包含汉化运行时，不包含、也不再分发官方程序本体。
 
 上游官方仓库（发布页、changelog 和文档，不含桌面端源码）：<https://github.com/github/app>
@@ -12,7 +14,7 @@ GitHub Copilot 桌面版（Windows）的非官方简体中文运行时汉化。
 
 - 运行时 DOM 翻译：精确文本、正则、placeholder/aria/title 属性；
 - `MutationObserver` 在 React 绘制前同步应用，页面切换不先闪英文；
-- 覆盖主界面、设置、仓库/文件夹设置、右键菜单、命令面板、右侧标签栏、空状态等；
+- 覆盖主界面、设置、仓库/文件夹设置、右键菜单、命令面板、右侧标签栏、空状态，以及 1.6.x 新增的入门清单、减少动态效果、实验功能和会话页文案；
 - 跳过代码块、终端、编辑器、聊天正文、Markdown 和输入框里的用户内容；
 - 持久 CDP 连接，页面刷新/SPA 切换后继续生效；
 - 安装器多源下载官方最新版，低于 3 MB/s 自动换源，并校验 GitHub 签名。
@@ -51,10 +53,10 @@ npm start
 
 ## 构建安装包
 
-要求：Node.js 24、NSIS 3.13（`makensis.exe`）、Rust GNU 工具链（`stable-x86_64-pc-windows-gnu`）。
+要求：Node.js 24、NSIS 3.13（`makensis.exe`）、Rust GNU 工具链（`stable-x86_64-pc-windows-gnu`）、PowerShell 7（构建脚本含中文，Windows PowerShell 5.1 可能按 ANSI 读取而报错）。
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scripts/build-release.ps1
+pwsh -NoProfile -ExecutionPolicy Bypass -File scripts/build-release.ps1
 ```
 
 产物在 `dist/release/`：
@@ -109,6 +111,7 @@ scripts/
 ## 已知限制
 
 - 官方桌面端闭源且没有 i18n 框架，界面文案硬编码在压缩后的 JS chunk 中；新版本可能新增文案，需要补词典；
+- 首页的轮换示例卡来自动态建议池，会随会话变化，只做了部分覆盖；
 - 极少数懒加载菜单/动态空状态可能仍有英文；
 - 托盘右键菜单由 Tauri/Windows 原生绘制，不在 WebView DOM 中，运行时注入无法翻译；
 - 不做子串替换，避免误翻译代码和用户内容。

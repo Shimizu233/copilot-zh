@@ -1,9 +1,9 @@
 {
   "meta": {
     "locale": "zh-CN",
-    "appVersion": "1.5.0",
+    "appVersion": "1.6.2",
     "bundleHash": "TBD",
-    "updatedAt": "2026-11-28T11:21:47.543Z",
+    "updatedAt": "2026-12-05T05:14:43.142Z",
     "source": "bootstrap"
   },
   "texts": {
@@ -1060,7 +1060,58 @@
     "Build on your code, documentation, and shared repositories.": "基于你的代码、文档和共享仓库继续构建。",
     "Nothing selected yet.": "还没有选择任何内容。",
     "Skip": "跳过",
-    "Scaffold a project structure with best practices.": "用最佳实践搭建项目结构。"
+    "Scaffold a project structure with best practices.": "用最佳实践搭建项目结构。",
+    "Computer": "计算机",
+    "Compare monorepo vs multi-repo and when to use each.": "比较 monorepo 与多仓库的差异，以及各自适用场景。",
+    "What causes memory leaks in long-running apps and how do I find them?": "长时间运行的应用为何会内存泄漏，该如何排查？",
+    "Write a script that watches a folder and converts CSV files to JSON.": "编写一个监视文件夹并将 CSV 文件转换为 JSON 的脚本。",
+    "Workspace": "工作区",
+    "Relevant from session": "会话相关内容",
+    "Resuming session": "正在恢复会话",
+    "Session:": "会话：",
+    "Create": "创建",
+    "Searched": "已搜索",
+    "Plain text": "纯文本",
+    "pull request": "拉取请求",
+    "Effort": "推理强度",
+    "None": "无",
+    "Low": "低",
+    "Medium": "中",
+    "High": "高",
+    "Max": "最高",
+    "Getting started checklist": "入门检查清单",
+    "Show the getting started checklist on the home screen.": "在主页显示入门检查清单。",
+    "Restore": "恢复",
+    "Always-allowed plugin extensions": "始终允许的插件扩展",
+    "Plugin extensions you always allow. They load without asking in every session except Autopilot. Revoke one to be asked again.": "你始终允许的插件扩展。除 Autopilot 外，它们会在每个会话中直接加载，不再询问。撤销一个后，下次会重新询问。",
+    "No plugin extensions are always allowed.": "没有始终允许的插件扩展。",
+    "Agent assessment": "代理评估",
+    "Generate and update agent assessments in pull request descriptions. Repositories can override this preference.": "在拉取请求描述中生成并更新代理评估。仓库可以覆盖此偏好。",
+    "Adjust zoom, contrast, cursor behavior, color distinctions, and motion.": "调整缩放、对比度、光标行为、颜色区分和动态效果。",
+    "Reduce motion": "减少动态效果",
+    "System follows your operating system. Always disables app animations and transitions. Never ignores the system reduced-motion preference.": "“跟随系统”会遵循操作系统设置；“始终”会关闭应用动画和过渡；“从不”会忽略系统的减少动态效果偏好。",
+    "Always": "始终",
+    "Never": "从不",
+    "Choose whether switches show On/Off labels, I/O symbols and whether charts use texture.": "选择开关是否显示开/关标签和 I/O 符号，以及图表是否使用纹理。",
+    "Press a shortcut · ESC to cancel": "按下快捷键 · ESC 取消",
+    "Previous prompt": "上一条提示词",
+    "Next prompt": "下一条提示词",
+    "PR agent assessment": "PR 代理评估",
+    "Ask agents for revision-aware PR confidence assessments and render them visually. Turn off to restore ordinary Markdown and PR instructions.": "让代理提供能感知修订的 PR 置信度评估，并以可视化方式呈现。关闭后恢复普通 Markdown 和 PR 指令。",
+    "Pull request state menu": "拉取请求状态菜单",
+    "Change a pull request's state from its status badge.": "通过状态徽章更改拉取请求的状态。",
+    "Visual refresh": "视觉焕新",
+    "Draw menus, popovers, dialogs, toasts and the composer with a thin solid edge and layered shadows. In GitHub Dark, also make them lighter than the page so they sit above it. GitHub Light, Dark and Dark dimmed only.": "使用细实线边框和分层阴影绘制菜单、弹出层、对话框、通知和输入框。在 GitHub Dark 中，还会让它们比页面更亮，以突出层次。仅适用于 GitHub Light、Dark 和 Dark dimmed。",
+    "Minimal composer": "极简输入框",
+    "Write in a one-line box with the session's settings in a row below it, and edit a sent prompt in place, where it was sent. Long prompts fold to their first lines.": "在一行输入框中写作，会话设置位于下方一行，并可在发送位置直接编辑已发送的提示词。长提示词会折叠为首行。",
+    "Delegate a task. Use / for commands, & sessions, @ files…": "委派任务。使用 / 执行命令，& 引用会话，@ 引用文件…",
+    "Model & reasoning": "模型与推理",
+    "Set thinking effort": "设置思考强度",
+    "Design a REST API with pagination, filtering, and error handling.": "设计一个支持分页、筛选和错误处理的 REST API。",
+    "Compare SQL and NoSQL databases with decision criteria for each.": "比较 SQL 与 NoSQL 数据库，并给出各自的选型标准。",
+    "Draft a product requirements doc with user stories and success metrics.": "起草一份产品需求文档，包含用户故事和成功指标。",
+    "Create a reusable technical design doc template for feature proposals.": "为功能提案创建可复用的技术设计文档模板。",
+    "Create an accessibility audit checklist for web interfaces.": "为网页界面创建无障碍审计检查清单。"
   },
   "patterns": [
     {
@@ -1158,6 +1209,18 @@
     {
       "pattern": "^Open in (.+)$",
       "replacement": "在 $1 中打开"
+    },
+    {
+      "pattern": "^Thought for (\\d+)s$",
+      "replacement": "思考了 $1 秒"
+    },
+    {
+      "pattern": "^Thought for (\\d+)m (\\d+)s$",
+      "replacement": "思考了 $1 分 $2 秒"
+    },
+    {
+      "pattern": "^Thought for (\\d+)m$",
+      "replacement": "思考了 $1 分钟"
     }
   ],
   "attrs": {
@@ -1183,7 +1246,9 @@
       "Ask anything or paste a URL. Use / for commands, & for sessions, # issues…": "输入任何内容或粘贴网址。使用 / 执行命令，& 引用会话，# 引用议题…",
       "What feedback would you like to share?": "你想分享什么反馈？",
       "Search tabs": "搜索标签页",
-      "Search settings": "搜索设置"
+      "Search settings": "搜索设置",
+      "Search or paste a URL…": "搜索或粘贴网址…",
+      "Delegate a task. Use / for commands, & sessions, @ files…": "委派任务。使用 / 执行命令，& 引用会话，@ 引用文件…"
     },
     "aria-label": {
       "Close dialog": "关闭对话框",
@@ -1326,7 +1391,40 @@
       "Add widget, Ctrl + Shift + A": "添加小组件，Ctrl + Shift + A",
       "Add to Library": "添加到资料库",
       "Share browser tab with agent": "与代理共享浏览器标签页",
-      "Scroll tabs left": "向左滚动标签页"
+      "Scroll tabs left": "向左滚动标签页",
+      "Restore Getting started checklist": "恢复入门检查清单",
+      "Reduce motion": "减少动态效果",
+      "Reset to default palette": "重置为默认调色板",
+      "Command palette": "命令面板",
+      "Run": "运行",
+      "Open in Git Bash": "在 Git Bash 中打开",
+      "Open in other apps": "在其他应用中打开",
+      "Copy Plain text code": "复制纯文本代码",
+      "Plain text code": "纯文本代码",
+      "Bookmark to timeline": "收藏到时间线",
+      "Copy assistant message": "复制助手消息",
+      "Response details, more info": "回复详情，更多信息",
+      "More response actions": "更多回复操作",
+      "Conversation timeline": "对话时间线",
+      "Resize panel": "调整面板大小",
+      "Terminal, Control + Backtick": "终端，Control + 反引号",
+      "Settings": "设置",
+      "Environment: Computer, This computer": "环境：计算机，这台电脑",
+      "Show Copilot CLI Session, Last 360 days": "显示 Copilot CLI 会话，最近 360 天",
+      "Effort, None": "推理强度：无",
+      "Effort, Low": "推理强度：低",
+      "Effort, Medium": "推理强度：中",
+      "Effort, High": "推理强度：高",
+      "Effort, Max": "推理强度：最高",
+      "Compare monorepo vs multi-repo and when to use each.": "比较 monorepo 与多仓库的差异，以及各自适用场景。",
+      "What causes memory leaks in long-running apps and how do I find them?": "长时间运行的应用为何会内存泄漏，该如何排查？",
+      "Write a script that watches a folder and converts CSV files to JSON.": "编写一个监视文件夹并将 CSV 文件转换为 JSON 的脚本。",
+      "Design a REST API with pagination, filtering, and error handling.": "设计一个支持分页、筛选和错误处理的 REST API。",
+      "Compare SQL and NoSQL databases with decision criteria for each.": "比较 SQL 与 NoSQL 数据库，并给出各自的选型标准。",
+      "Draft a product requirements doc with user stories and success metrics.": "起草一份产品需求文档，包含用户故事和成功指标。",
+      "Search or paste a URL…": "搜索或粘贴网址…",
+      "Create a reusable technical design doc template for feature proposals.": "为功能提案创建可复用的技术设计文档模板。",
+      "Create an accessibility audit checklist for web interfaces.": "为网页界面创建无障碍审计检查清单。"
     },
     "title": {},
     "alt": {},
@@ -1352,6 +1450,54 @@
   ],
   "attrPatterns": {
     "aria-label": [
+      [
+        "^(\\d+) minutes? ago, Response sent, show timestamp$",
+        "$1 分钟前发送的回复，显示时间戳"
+      ],
+      [
+        "^(\\d+) hours? ago, Response sent, show timestamp$",
+        "$1 小时前发送的回复，显示时间戳"
+      ],
+      [
+        "^(\\d+) days? ago, Response sent, show timestamp$",
+        "$1 天前发送的回复，显示时间戳"
+      ],
+      [
+        "^(.+), pull request$",
+        "$1，拉取请求"
+      ],
+      [
+        "^Model, (.+)$",
+        "模型：$1"
+      ],
+      [
+        "^(.+), opens (.+)$",
+        "$1，打开 $2"
+      ],
+      [
+        "^Recording shortcut for (.+)\\. Press a key combination, or Escape to cancel\\.$",
+        "正在录制“$1”的快捷键。请按下组合键，或按 Escape 取消。"
+      ],
+      [
+        "^Show (.+), Last (\\d+) days$",
+        "显示 $1，最近 $2 天"
+      ],
+      [
+        "^(.+)\\. Idle\\.$",
+        "$1。空闲。"
+      ],
+      [
+        "^(.+), open user menu$",
+        "$1，打开用户菜单"
+      ],
+      [
+        "^(.+), model and reasoning, Ctrl \\+ Shift \\+ E$",
+        "$1，模型与推理，Ctrl + Shift + E"
+      ],
+      [
+        "^Environment: (.+), This computer$",
+        "环境：$1，这台电脑"
+      ],
       [
         "^Edit shortcut for (.+)$",
         "编辑“$1”的快捷键"
