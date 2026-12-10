@@ -1,9 +1,9 @@
 {
   "meta": {
     "locale": "zh-CN",
-    "appVersion": "1.6.2",
+    "appVersion": "1.7.0",
     "bundleHash": "TBD",
-    "updatedAt": "2026-12-05T05:14:43.142Z",
+    "updatedAt": "2026-12-10T05:49:39.645Z",
     "source": "bootstrap"
   },
   "texts": {
@@ -1111,7 +1111,33 @@
     "Compare SQL and NoSQL databases with decision criteria for each.": "比较 SQL 与 NoSQL 数据库，并给出各自的选型标准。",
     "Draft a product requirements doc with user stories and success metrics.": "起草一份产品需求文档，包含用户故事和成功指标。",
     "Create a reusable technical design doc template for feature proposals.": "为功能提案创建可复用的技术设计文档模板。",
-    "Create an accessibility audit checklist for web interfaces.": "为网页界面创建无障碍审计检查清单。"
+    "Create an accessibility audit checklist for web interfaces.": "为网页界面创建无障碍审计检查清单。",
+    "Play sounds when a session needs attention and when you dictate.": "会话需要注意或你进行语音听写时播放声音。",
+    "Plugin extensions you always allow. They load without asking in Interactive mode. Use the menu beside Revoke to allow an extension in assisted Autopilot. Revoke one to be asked again.": "你始终允许的插件扩展。它们会在交互模式下直接加载，不再询问。使用“撤销”旁的菜单，可以允许扩展在辅助 Autopilot 中运行。撤销一个后，下次会重新询问。",
+    "Switch to panel tab by number": "按编号切换到面板标签页",
+    "Pause media during voice dictation": "语音听写时暂停媒体播放",
+    "Pause playing media while voice dictation records and resume it afterward.": "语音听写录音时暂停正在播放的媒体，结束后恢复播放。",
+    "Checking for a connection to the browser extension.": "正在检查与浏览器扩展的连接。",
+    "MCP Apps": "MCP 应用",
+    "Show interactive apps from connected MCP servers in conversations and the side panel.": "在对话和侧边面板中显示来自已连接 MCP 服务器的交互式应用。",
+    "Programatic tool calling": "程序化工具调用",
+    "Programmatic tool calling": "程序化工具调用",
+    "When enabled, Copilot SDK sessions offer a `run_program` tool that runs a sandboxed JavaScript program to call other tools and return a reduced result, instead of making each call separately, and the system prompt explains when to use it. Tool calls inside a program keep their normal permissions. Replaces model-hosted programmatic tool calling. Applies to new and resumed sessions.": "启用后，Copilot SDK 会话会提供一个 `run_program` 工具，用于运行沙箱中的 JavaScript 程序来调用其他工具并返回精简结果，而不是逐个发起调用；系统提示词会说明何时使用它。程序内的工具调用保留其正常权限。此功能取代由模型托管的编程式工具调用，适用于新建和恢复的会话。",
+    "WebView2 crash dump metadata": "WebView2 崩溃转储元数据",
+    "When the app's WebView2 browser or renderer process fails, look for the local crash dump WebView2 wrote and add its report ID and size to the crash report. The dump itself stays on this device and is never uploaded.": "当应用的 WebView2 浏览器或渲染进程失败时，查找 WebView2 写入本机的崩溃转储，并将其报告 ID 和大小添加到崩溃报告中。转储文件本身保留在此设备上，绝不会上传。",
+    "Sort by": "排序方式",
+    "Last activity": "最近活动",
+    "Show": "显示",
+    "Filters": "筛选",
+    "Origin": "来源",
+    "Reset filters": "重置筛选",
+    "Collapse all": "全部折叠",
+    "Ask anything. Use / for commands, & sessions, @ files…": "输入任何内容。使用 / 执行命令，& 引用会话，@ 引用文件…",
+    "Copy image": "复制图片",
+    "Open in browser": "在浏览器中打开",
+    "Fit to window": "适应窗口",
+    "Allow in Autopilot": "在 Autopilot 中允许",
+    "Stop": "停止"
   },
   "patterns": [
     {
@@ -1221,6 +1247,18 @@
     {
       "pattern": "^Thought for (\\d+)m$",
       "replacement": "思考了 $1 分钟"
+    },
+    {
+      "pattern": "^resets in (\\d+)d$",
+      "replacement": "$1 天后重置"
+    },
+    {
+      "pattern": "^resets in (\\d+)h$",
+      "replacement": "$1 小时后重置"
+    },
+    {
+      "pattern": "^resets in (\\d+)m$",
+      "replacement": "$1 分钟后重置"
     }
   ],
   "attrs": {
@@ -1424,7 +1462,13 @@
       "Draft a product requirements doc with user stories and success metrics.": "起草一份产品需求文档，包含用户故事和成功指标。",
       "Search or paste a URL…": "搜索或粘贴网址…",
       "Create a reusable technical design doc template for feature proposals.": "为功能提案创建可复用的技术设计文档模板。",
-      "Create an accessibility audit checklist for web interfaces.": "为网页界面创建无障碍审计检查清单。"
+      "Create an accessibility audit checklist for web interfaces.": "为网页界面创建无障碍审计检查清单。",
+      "Group by, Repository": "分组方式：仓库",
+      "Sort by, Last activity": "排序方式：最近活动",
+      "Status": "状态",
+      "Environment": "环境",
+      "Origin": "来源",
+      "Retry": "重试"
     },
     "title": {},
     "alt": {},
@@ -1450,6 +1494,18 @@
   ],
   "attrPatterns": {
     "aria-label": [
+      [
+        "^Copy (.+) code$",
+        "复制 $1 代码"
+      ],
+      [
+        "^Chats, (\\d+)\\.$",
+        "聊天，$1。"
+      ],
+      [
+        "^resets in (\\d+) days, Chat messages, show timestamp$",
+        "聊天消息将在 $1 天后重置，显示时间戳"
+      ],
       [
         "^(\\d+) minutes? ago, Response sent, show timestamp$",
         "$1 分钟前发送的回复，显示时间戳"
