@@ -1,9 +1,9 @@
 {
   "meta": {
     "locale": "zh-CN",
-    "appVersion": "1.7.0",
+    "appVersion": "1.8.0",
     "bundleHash": "TBD",
-    "updatedAt": "2026-12-10T05:49:39.645Z",
+    "updatedAt": "2026-12-16T11:35:14.063Z",
     "source": "bootstrap"
   },
   "texts": {
@@ -1137,7 +1137,41 @@
     "Open in browser": "在浏览器中打开",
     "Fit to window": "适应窗口",
     "Allow in Autopilot": "在 Autopilot 中允许",
-    "Stop": "停止"
+    "Stop": "停止",
+    "Search and interact with Slack conversations and workspace content. Uses Slack's MCP server at https://mcp.slack.com/mcp. GitHub handles sign-in. Learn more: https://docs.slack.dev/ai/slack-mcp-server/": "搜索并与 Slack 对话和工作区内容交互。使用 Slack 的 MCP 服务器：https://mcp.slack.com/mcp。GitHub 处理登录。了解更多：https://docs.slack.dev/ai/slack-mcp-server/",
+    "Search and analyze Algolia indices available to your account. Uses Algolia's MCP server at https://mcp.algolia.com/mcp. GitHub handles sign-in. Learn more: https://www.algolia.com/doc/guides/model-context-protocol/productivity-mcp": "搜索并分析账户可用的 Algolia 索引。使用 Algolia 的 MCP 服务器：https://mcp.algolia.com/mcp。GitHub 处理登录。了解更多：https://www.algolia.com/doc/guides/model-context-protocol/productivity-mcp",
+    "Analyze product usage data in Amplitude. Uses Amplitude's MCP server at https://mcp.amplitude.com/mcp. GitHub handles sign-in. Learn more: https://amplitude.com/docs/amplitude-ai/amplitude-mcp": "在 Amplitude 中分析产品使用数据。使用 Amplitude 的 MCP 服务器：https://mcp.amplitude.com/mcp。GitHub 处理登录。了解更多：https://amplitude.com/docs/amplitude-ai/amplitude-mcp",
+    "Find and run Apify Actors to collect and process web data. Uses Apify's MCP server at https://mcp.apify.com/. GitHub handles sign-in. Learn more: https://docs.apify.com/mcp": "查找并运行 Apify Actors 以收集和处理 Web 数据。使用 Apify 的 MCP 服务器：https://mcp.apify.com/。GitHub 处理登录。了解更多：https://docs.apify.com/mcp",
+    "Search and manage Jira and Confluence content with Atlassian Rovo. Uses Atlassian's MCP server at https://mcp.atlassian.com/v2/mcp. GitHub handles sign-in. Learn more: https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/": "使用 Atlassian Rovo 搜索和管理 Jira 与 Confluence 内容。使用 Atlassian 的 MCP 服务器：https://mcp.atlassian.com/v2/mcp。GitHub 处理登录。了解更多：https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/",
+    "Work with CRM records, tasks, and notes in Attio. Uses Attio's MCP server at https://mcp.attio.com/mcp. GitHub handles sign-in. Learn more: https://docs.attio.com/mcp/overview": "在 Attio 中处理 CRM 记录、任务和笔记。使用 Attio 的 MCP 服务器：https://mcp.attio.com/mcp。GitHub 处理登录。了解更多：https://docs.attio.com/mcp/overview",
+    "Query Axiom data through its US MCP endpoint. Not suitable for EU-only query-result residency. Uses Axiom's MCP server at https://mcp.axiom.co/mcp. GitHub handles sign-in. Learn more: https://axiom.co/docs/console/intelligence/mcp-server": "通过其美国 MCP 端点查询 Axiom 数据。不适用于仅限欧盟的查询结果驻留要求。使用 Axiom 的 MCP 服务器：https://mcp.axiom.co/mcp。GitHub 处理登录。了解更多：https://axiom.co/docs/console/intelligence/mcp-server",
+    "Run Kusto queries and explore data in Azure Data Explorer. Uses Microsoft's Azure Data Explorer connector through Connector Gateway. Learn more: https://learn.microsoft.com/en-us/connectors/kusto/": "在 Azure Data Explorer 中运行 Kusto 查询并探索数据。通过 Connector Gateway 使用 Microsoft 的 Azure Data Explorer 连接器。了解更多：https://learn.microsoft.com/en-us/connectors/kusto/",
+    "Work with Azure DevOps work items, repositories, pipelines, and boards. Uses Microsoft's Azure DevOps Remote MCP server through Connector Gateway. Learn more: https://learn.microsoft.com/en-us/connectors/adomcpserver/": "处理 Azure DevOps 工作项、仓库、流水线和看板。通过 Connector Gateway 使用 Microsoft 的 Azure DevOps 远程 MCP 服务器。了解更多：https://learn.microsoft.com/en-us/connectors/adomcpserver/",
+    "Create and manage Bitly links and view click analytics. Uses Bitly's MCP server at https://api-ssl.bitly.com/v4/mcp. GitHub handles sign-in. Learn more: https://dev.bitly.com/bitly-mcp/": "创建和管理 Bitly 链接，并查看点击分析。使用 Bitly 的 MCP 服务器：https://api-ssl.bitly.com/v4/mcp。GitHub 处理登录。了解更多：https://dev.bitly.com/bitly-mcp/",
+    "Search and manage permitted Box content and use Box AI. Requires Box MCP to be enabled by an admin. Uses Box's MCP server at https://mcp.box.com/. GitHub handles sign-in. Learn more: https://developer.box.com/guides/box-mcp/setup": "搜索和管理允许访问的 Box 内容，并使用 Box AI。需要管理员启用 Box MCP。使用 Box 的 MCP 服务器：https://mcp.box.com/。GitHub 处理登录。了解更多：https://developer.box.com/guides/box-mcp/setup",
+    "Access BrowserStack test information. Uses BrowserStack's MCP server at https://mcp.browserstack.com/mcp. GitHub handles sign-in. Learn more: https://www.browserstack.com/docs/browserstack-mcp-server/get-started/remote-mcp-server": "访问 BrowserStack 测试信息。使用 BrowserStack 的 MCP 服务器：https://mcp.browserstack.com/mcp。GitHub 处理登录。了解更多：https://www.browserstack.com/docs/browserstack-mcp-server/get-started/remote-mcp-server",
+    "Work with Buildkite pipelines and builds. Uses Buildkite's MCP server at https://mcp.buildkite.com/mcp. GitHub handles sign-in. Learn more: https://buildkite.com/docs/apis/mcp-server": "使用 Buildkite 流水线和构建。使用 Buildkite 的 MCP 服务器：https://mcp.buildkite.com/mcp。GitHub 处理登录。了解更多：https://buildkite.com/docs/apis/mcp-server",
+    "Nothing here yet": "这里还没有内容",
+    "Search and interact with Slack conversations and workspace content. Uses Slack's MCP server at https://mcp.slack.com/mcp. GitHub handles sign-in.": "搜索并与 Slack 对话和工作区内容交互。使用 Slack 的 MCP 服务器：https://mcp.slack.com/mcp。GitHub 处理登录。",
+    "Search and analyze Algolia indices available to your account. Uses Algolia's MCP server at https://mcp.algolia.com/mcp. GitHub handles sign-in.": "搜索并分析账户可用的 Algolia 索引。使用 Algolia 的 MCP 服务器：https://mcp.algolia.com/mcp。GitHub 处理登录。",
+    "Analyze product usage data in Amplitude. Uses Amplitude's MCP server at https://mcp.amplitude.com/mcp. GitHub handles sign-in.": "在 Amplitude 中分析产品使用数据。使用 Amplitude 的 MCP 服务器：https://mcp.amplitude.com/mcp。GitHub 处理登录。",
+    "Find and run Apify Actors to collect and process web data. Uses Apify's MCP server at https://mcp.apify.com/. GitHub handles sign-in.": "查找并运行 Apify Actors 以收集和处理 Web 数据。使用 Apify 的 MCP 服务器：https://mcp.apify.com/。GitHub 处理登录。",
+    "Search and manage Jira and Confluence content with Atlassian Rovo. Uses Atlassian's MCP server at https://mcp.atlassian.com/v2/mcp. GitHub handles sign-in.": "使用 Atlassian Rovo 搜索和管理 Jira 与 Confluence 内容。使用 Atlassian 的 MCP 服务器：https://mcp.atlassian.com/v2/mcp。GitHub 处理登录。",
+    "Work with CRM records, tasks, and notes in Attio. Uses Attio's MCP server at https://mcp.attio.com/mcp. GitHub handles sign-in.": "在 Attio 中处理 CRM 记录、任务和笔记。使用 Attio 的 MCP 服务器：https://mcp.attio.com/mcp。GitHub 处理登录。",
+    "Query Axiom data through its US MCP endpoint. Not suitable for EU-only query-result residency. Uses Axiom's MCP server at https://mcp.axiom.co/mcp. GitHub handles sign-in.": "通过其美国 MCP 端点查询 Axiom 数据。不适用于仅限欧盟的查询结果驻留要求。使用 Axiom 的 MCP 服务器：https://mcp.axiom.co/mcp。GitHub 处理登录。",
+    "Run Kusto queries and explore data in Azure Data Explorer. Uses Microsoft's Azure Data Explorer connector through Connector Gateway.": "在 Azure Data Explorer 中运行 Kusto 查询并探索数据。通过 Connector Gateway 使用 Microsoft 的 Azure Data Explorer 连接器。",
+    "Work with Azure DevOps work items, repositories, pipelines, and boards. Uses Microsoft's Azure DevOps Remote MCP server through Connector Gateway.": "处理 Azure DevOps 工作项、仓库、流水线和看板。通过 Connector Gateway 使用 Microsoft 的 Azure DevOps 远程 MCP 服务器。",
+    "Create and manage Bitly links and view click analytics. Uses Bitly's MCP server at https://api-ssl.bitly.com/v4/mcp. GitHub handles sign-in.": "创建和管理 Bitly 链接，并查看点击分析。使用 Bitly 的 MCP 服务器：https://api-ssl.bitly.com/v4/mcp。GitHub 处理登录。",
+    "Search and manage permitted Box content and use Box AI. Requires Box MCP to be enabled by an admin. Uses Box's MCP server at https://mcp.box.com/. GitHub handles sign-in.": "搜索和管理允许访问的 Box 内容，并使用 Box AI。需要管理员启用 Box MCP。使用 Box 的 MCP 服务器：https://mcp.box.com/。GitHub 处理登录。",
+    "Access BrowserStack test information. Uses BrowserStack's MCP server at https://mcp.browserstack.com/mcp. GitHub handles sign-in.": "访问 BrowserStack 测试信息。使用 BrowserStack 的 MCP 服务器：https://mcp.browserstack.com/mcp。GitHub 处理登录。",
+    "Work with Buildkite pipelines and builds. Uses Buildkite's MCP server at https://mcp.buildkite.com/mcp. GitHub handles sign-in.": "使用 Buildkite 流水线和构建。使用 Buildkite 的 MCP 服务器：https://mcp.buildkite.com/mcp。GitHub 处理登录。",
+    "Connector": "连接器",
+    "Endpoint": "端点",
+    "about": "关于",
+    ". Opens in a new browser tab.": "。将在新浏览器标签页中打开。",
+    "Your 2026 had range": "你的 2026 很有料",
+    "Look back on your year, revisit your favorite models, and share your results.": "回顾你的这一年，重新看看你最爱的模型，并分享你的成果。",
+    "Get GitHub App'd": "试试 GitHub App"
   },
   "patterns": [
     {
@@ -1468,7 +1502,11 @@
       "Status": "状态",
       "Environment": "环境",
       "Origin": "来源",
-      "Retry": "重试"
+      "Retry": "重试",
+      "Run in terminal": "在终端中运行",
+      "Workspace tabs": "工作区标签页",
+      "Close Library": "关闭资料库",
+      "View options": "查看选项"
     },
     "title": {},
     "alt": {},
@@ -1494,6 +1532,18 @@
   ],
   "attrPatterns": {
     "aria-label": [
+      [
+        "^(.+), Install skill$",
+        "，安装技能"
+      ],
+      [
+        "^New session for (.+)$",
+        "为  新建会话"
+      ],
+      [
+        "^(.+), new session$",
+        "，新建会话"
+      ],
       [
         "^Copy (.+) code$",
         "复制 $1 代码"
