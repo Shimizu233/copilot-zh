@@ -4,7 +4,7 @@ GitHub Copilot 桌面版（Windows）的非官方简体中文运行时汉化。
 
 不修改官方安装目录、不替换 `github.exe`、不破坏官方签名。通过 WebView2 DevTools Protocol 在运行时注入翻译脚本，并提供 NSIS 安装包把「官方最新版 + 汉化运行时 + 快捷方式」串起来。
 
-当前适配上游 **GitHub Copilot 1.7.0**（2026-12-10）。词典包含 1131 条精确文本、30 条整句正则、180 条 aria 与 24 条 placeholder 规则。
+当前适配上游 **GitHub Copilot 1.8.0**（2026-12-16）。词典包含 1165 条精确文本、30 条整句正则、184 条 aria 与 24 条 placeholder 规则。
 
 > 非官方项目，与 GitHub, Inc. 无关。官方桌面端是闭源软件；本仓库只包含汉化运行时，不包含、也不再分发官方程序本体。
 
@@ -14,7 +14,7 @@ GitHub Copilot 桌面版（Windows）的非官方简体中文运行时汉化。
 
 - 运行时 DOM 翻译：精确文本、正则、placeholder/aria/title 属性；
 - `MutationObserver` 在 React 绘制前同步应用，页面切换不先闪英文；
-- 覆盖主界面、设置、仓库/文件夹设置、右键菜单、命令面板、右侧标签栏、空状态，以及 1.6/1.7 新增的入门清单、减少动态效果、Browser Use、MCP Apps、语音听写和侧边栏筛选等文案；
+- 覆盖主界面、设置、仓库/文件夹设置、右键菜单、命令面板、右侧标签栏、空状态，以及 1.6–1.8 新增的入门清单、减少动态效果、Browser Use、MCP Apps、Connector 详情、Library 分组和年度回顾等文案；
 - 跳过代码块、终端、编辑器、聊天正文、Markdown 和输入框里的用户内容；
 - 持久 CDP 连接，页面刷新/SPA 切换后继续生效；
 - 安装器多源下载官方最新版，低于 3 MB/s 自动换源，并校验 GitHub 签名。
