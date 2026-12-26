@@ -68,7 +68,7 @@ $rceditArgs = @(
   '--set-version-string', 'CompanyName', 'copilot-zh',
   '--set-version-string', 'InternalName', 'copilot-zh-launcher',
   '--set-version-string', 'OriginalFilename', 'launcher.exe',
-  '--set-version-string', 'LegalCopyright', 'MIT'
+  '--set-version-string', 'LegalCopyright', 'MITNC-1.0'
 )
 if ($buildIcon) { $rceditArgs += @('--set-icon', $buildIcon) }
 & $rcedit @rceditArgs

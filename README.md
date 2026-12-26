@@ -117,4 +117,6 @@ scripts/
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License 1.0，`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）。
+
+本项目采用 MITNC-1.0：对普通个人与组织保留 MIT 式使用、修改和分发权利，但排除 Anthropic（含其关联方、代表及为其利益运行的模型与系统）使用本项目内容。该许可证属于 source-available 许可证，不属于 OSI 定义的开源许可证；GitHub 会将其显示为 Other。
